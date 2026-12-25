@@ -57,4 +57,4 @@ To rebuild the static bundle locally at any time, run `npm run build` (outputs t
 
 ## License
 
-Apache-2.0
+All rights reserved — see [LICENSE](LICENSE) for details.
