@@ -40,7 +40,7 @@ Every feature works locally without any API keys or backend setup. If you also w
 
 ## Deploying to GitHub Pages
 
-Vite is configured with relative asset paths (`base: './'` in `vite.config.ts`) so the built app works directly under `https://<your-username>.github.io/<repo-name>/`:
+Vite is configured with relative asset paths (`base: './'` in `vite.config.ts`) so the built app works directly under `https://bruce12-glitch.github.io/receipt-analyser/`:
 
 1. Open your repository **Settings -> Pages**.
 2. Under **Build and deployment -> Source**, choose **Deploy from a branch**, select the `gh-pages` branch and `/ (root)`, and click **Save**.
